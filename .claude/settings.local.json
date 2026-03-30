@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:kissapi.ai)",
+      "WebFetch(domain:forum.cursor.com)",
+      "WebFetch(domain:www.getaiperks.com)",
+      "WebFetch(domain:salesso.com)",
+      "WebFetch(domain:cursor.com)",
+      "Bash(find \"C:\\\\Users\\\\liran\\\\Documents\\\\Ari Games\\\\Space Shooter\\\\Legacy Collection\" -type f | sed 's/.*\\\\.//' | sort | uniq -c | sort -rn)",
+      "Bash(cd \"C:\\\\Users\\\\liran\\\\Documents\\\\Ari Games\\\\ninja run\" && powershell -Command \"\nNew-Item -ItemType Directory -Force -Path 'assets','src','src/scenes' | Out-Null\n\\\\$src = 'C:\\\\Users\\\\liran\\\\Documents\\\\Ari Games\\\\Space Shooter\\\\Legacy Collection\\\\Assets'\n\\\\$dst = 'C:\\\\Users\\\\liran\\\\Documents\\\\Ari Games\\\\ninja run\\\\assets'\nCopy-Item \\\\\"\\\\$src\\\\Characters\\\\top-down-dungeon-enemy-robot\\\\Spritesheets\\\\robot-walk-front.png\\\\\" \\\\\"\\\\$dst\\\\guard-front.png\\\\\"\nCopy-Item \\\\\"\\\\$src\\\\Characters\\\\top-down-dungeon-enemy-robot\\\\Spritesheets\\\\robot-walk-back.png\\\\\" \\\\\"\\\\$dst\\\\guard-back.png\\\\\"\nCopy-Item \\\\\"\\\\$src\\\\Characters\\\\top-down-dungeon-enemy-robot\\\\Spritesheets\\\\robot-walk-side.png\\\\\" \\\\\"\\\\$dst\\\\guard-side.png\\\\\"\nCopy-Item \\\\\"\\\\$src\\\\Characters\\\\Top-Down-16-bit-fantasy\\\\Characters pack 1\\\\Guy\\\\aseprite.png\\\\\" \\\\\"\\\\$dst\\\\player.png\\\\\"\nCopy-Item \\\\\"\\\\$src\\\\Environments\\\\top-down-dungeon-sci-fi\\\\PNG\\\\tileset-top-down-sci-fi.png\\\\\" \\\\\"\\\\$dst\\\\tileset.png\\\\\"\nCopy-Item \\\\\"\\\\$src\\\\Misc\\\\EnemyDeath\\\\spritesheet.png\\\\\" \\\\\"\\\\$dst\\\\enemy-death.png\\\\\"\nCopy-Item \\\\\"\\\\$src\\\\Misc\\\\Hit\\\\hit.png\\\\\" \\\\\"\\\\$dst\\\\hit.png\\\\\"\nCopy-Item \\\\\"\\\\$src\\\\Misc\\\\Dagger\\\\dagger.png\\\\\" \\\\\"\\\\$dst\\\\dagger.png\\\\\"\nCopy-Item \\\\\"\\\\$src\\\\Misc\\\\gems\\\\spritesheets\\\\gems-spritesheet.png\\\\\" \\\\\"\\\\$dst\\\\gems.png\\\\\"\nWrite-Host 'Assets copied.'\n\")",
+      "Bash(SRC=\"/c/Users/liran/Documents/Ari Games/Space Shooter/Legacy Collection/Assets\"\nDST=\"/c/Users/liran/Documents/Ari Games/ninja run/assets\"\nmkdir -p \"$DST\" \"/c/Users/liran/Documents/Ari Games/ninja run/src/scenes\"\ncp \"$SRC/Characters/top-down-dungeon-enemy-robot/Spritesheets/robot-walk-front.png\" \"$DST/guard-front.png\"\ncp \"$SRC/Characters/top-down-dungeon-enemy-robot/Spritesheets/robot-walk-back.png\" \"$DST/guard-back.png\"\ncp \"$SRC/Characters/top-down-dungeon-enemy-robot/Spritesheets/robot-walk-side.png\" \"$DST/guard-side.png\"\ncp \"$SRC/Characters/Top-Down-16-bit-fantasy/Characters pack 1/Guy/aseprite.png\" \"$DST/player.png\"\ncp \"$SRC/Environments/top-down-dungeon-sci-fi/PNG/tileset-top-down-sci-fi.png\" \"$DST/tileset.png\"\ncp \"$SRC/Misc/EnemyDeath/spritesheet.png\" \"$DST/enemy-death.png\"\ncp \"$SRC/Misc/Hit/hit.png\" \"$DST/hit.png\"\ncp \"$SRC/Misc/Dagger/dagger.png\" \"$DST/dagger.png\"\ncp \"$SRC/Misc/gems/spritesheets/gems-spritesheet.png\" \"$DST/gems.png\"\necho \"Done\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8080/index.html)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8080/ 2>/dev/null)",
+      "Bash(cd \"C:\\\\Users\\\\liran\\\\Documents\\\\Ari Games\\\\ninja run\" && node -e \"\nconst fs = require\\('fs'\\);\nconst files = ['src/scenes/GameScene.js','src/scenes/ExteriorScene.js','src/scenes/UIScene.js','src/scenes/MenuScene.js'];\nfiles.forEach\\(f => {\n  try {\n    new Function\\(fs.readFileSync\\(f,'utf8'\\)\\);\n    console.log\\('OK: ' + f\\);\n  } catch\\(e\\) {\n    console.log\\('ERROR in ' + f + ': ' + e.message\\);\n  }\n}\\);\n\")",
+      "Bash(cd \"C:\\\\Users\\\\liran\\\\Documents\\\\Ari Games\\\\ninja run\" && npx acorn --ecma2020 --module src/scenes/GameScene.js 2>&1 | tail -5)",
+      "Bash(cd \"C:\\\\Users\\\\liran\\\\Documents\\\\Ari Games\\\\ninja run\" && npx acorn --ecma2020 src/scenes/GameScene.js 2>&1 | grep -i \"error\\\\|unexpected\" | head -10)",
+      "Bash(curl -s http://localhost:7070 2>&1 | head -3; curl -s http://localhost:8090 2>&1 | head -3)",
+      "Bash(sleep 3 && curl -s http://localhost:8000 | head -5)",
+      "Bash(curl -s http://localhost:8000 | head -3)"
+    ]
+  }
+}
